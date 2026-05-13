@@ -1,0 +1,32 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+venv_dir/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Vector database index (FAISS index is generated locally)
+faiss_index/
+
+# Data folder (if you don't want to upload your private documents)
+data/uploaded_document.pdf
+
+# Streamlit/OS logs
+.streamlit/
+*.log
+*.tmp
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
